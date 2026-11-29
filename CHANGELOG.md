@@ -1,11 +1,11 @@
 # Changelog
 
-Todos os as mudanças relevantes deste projeto serão documentadas neste arquivo.
+Todas as mudanças relevantes deste projeto serão documentadas neste arquivo.
 
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o projeto adota
 o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
-## [0.2.0] — Não lançado
+## [0.2.0] — 2026-11-27
 
 ### Adicionado
 - Novo módulo `pncp-java-sdk-spring-boot-starter`: auto-configuração Spring Boot 3.x que expõe um

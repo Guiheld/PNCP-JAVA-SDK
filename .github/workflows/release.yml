@@ -110,4 +110,9 @@ jobs:
           TAG: ${{ inputs.tag }}
           TITLE: ${{ inputs.title }}
           BODY: ${{ inputs.description }}
-        run: gh release create "$TAG" --target master --title "$TITLE" --notes "$BODY"
+        run: |
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $TAG já existe — pulando criação (re-run para publicar em outro destino)."
+          else
+            gh release create "$TAG" --target master --title "$TITLE" --notes "$BODY"
+          fi
